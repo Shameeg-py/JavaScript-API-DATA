@@ -6,7 +6,7 @@ fetch(API_BASE_URL)
   .then((data) => console.log(data));
 // TODO: Rewrite the same request as an async function using async/await
 async function fetchAPi() {
-  let resData = await await fetch(
+  let resData =  await fetch(
     "https://matthew-dean-brown.github.io/lifechoices_api/",
   );
   let apiData = await resData.json();
